@@ -1,0 +1,131 @@
+/* Homepage Container */
+.homepage-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+/* Content Section */
+.content {
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+/* Headline */
+.headline {
+  font-size: 50px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+/* Subheadline */
+.subheadline {
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+/* Buttons Container */
+.buttons-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Sign-up Button Styles */
+.signup-btn {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Google Sign-up Button */
+.google {
+  background-color: #4285F4;
+  color: #fff;
+}
+
+.google:hover {
+  background-color: #357AE8;
+}
+
+/* Apple Sign-up Button */
+.apple {
+  background-color: #333;
+  color: #fff;
+}
+
+.apple:hover {
+  background-color: #222;
+}
+
+/* Create Account Button */
+.create {
+  background-color: #1DA1F2;
+  color: #fff;
+}
+
+.create:hover {
+  background-color: #0D8ADC;
+}
+
+/* "OR" text */
+.or-text {
+  font-size: 18px;
+  margin: 20px 0;
+}
+
+/* Sign-in Section */
+.signin-container {
+  margin-top: 20px;
+}
+
+.already-have-account {
+  font-size: 14px;
+}
+
+.signin-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #1DA1F2;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+}
+
+.signin-btn:hover {
+  background-color: #0D8ADC;
+}
+
+/* Reset default margin and padding */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Ensure the body and html elements take up full height */
+html, body {
+  height: 100%;
+  background-color: #000; /* Make sure the background color is consistent */
+}
+/* Logo */
+.logo {
+  width: 200px;  /* Decrease the width of the logo */
+  height: auto; /* Maintain aspect ratio */
+}
